@@ -566,7 +566,7 @@
     <!-- STATS STRIP -->
     <section aria-label="Highlights" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-14 relative">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="stat-card"><div class="text-3xl sm:text-4xl font-black gradient-text"><span data-count="10" id="stat-projects">10</span><span>+</span></div><p class="text-xs text-slate-400 mt-1 font-medium">Projects Shipped</p></div>
+            <div class="stat-card"><div class="text-3xl sm:text-4xl font-black gradient-text"><span data-count="11" id="stat-projects">11</span><span>+</span></div><p class="text-xs text-slate-400 mt-1 font-medium">Projects Shipped</p></div>
             <div class="stat-card"><div class="text-3xl sm:text-4xl font-black gradient-text"><span data-count="12">12</span><span>+</span></div><p class="text-xs text-slate-400 mt-1 font-medium">Technologies</p></div>
             <div class="stat-card"><div class="text-3xl sm:text-4xl font-black gradient-text"><span data-count="3">3</span></div><p class="text-xs text-slate-400 mt-1 font-medium">Core Disciplines</p></div>
             <div class="stat-card"><div class="text-3xl sm:text-4xl font-black gradient-text"><span data-count="100">100</span><span>%</span></div><p class="text-xs text-slate-400 mt-1 font-medium">Responsive Builds</p></div>
@@ -984,6 +984,35 @@
                         <a href="#health" class="text-purple-400 hover:text-purple-300 text-xs font-semibold flex items-center gap-1">
                             <span>Open Analysis</span>
                             <i data-lucide="arrow-down-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 11: Lagos Hustle -->
+                <div data-category="web" data-project="lagoshustle" class="project-card bg-slate-900 border border-slate-800 rounded-xl overflow-hidden hover:border-purple-500/50 transition duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-full h-52 bg-slate-800 overflow-hidden relative border-b border-slate-800">
+                            <img src="image_112.png" alt="Lagos Hustle 3D Browser Game" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h4 class="text-xl font-bold text-white group-hover:text-purple-400 transition">Lagos Hustle — 3D Browser Game</h4>
+                                <span class="text-[11px] font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 px-2.5 py-0.5 rounded-full">3D Web Game</span>
+                            </div>
+                            <p class="text-slate-400 text-xs leading-relaxed mb-4">
+                                Open-world Lagos-inspired 3D browser action game featuring driving, combat, side jobs, enterable buildings, police heat mechanics, and dual keyboard/touch controls.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-0 flex items-center justify-between">
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-300">
+                            <span class="bg-slate-800 px-2 py-0.5 rounded border border-slate-700">Three.js</span>
+                            <span class="bg-slate-800 px-2 py-0.5 rounded border border-slate-700">JavaScript</span>
+                            <span class="bg-slate-800 px-2 py-0.5 rounded border border-slate-700">3D Web</span>
+                        </div>
+                        <a href="https://lagoshust.netlify.app/" target="_blank" rel="noopener noreferrer" class="text-purple-400 hover:text-purple-300 text-xs font-semibold flex items-center gap-1">
+                            <span>Play Game</span>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                         </a>
                     </div>
                 </div>
@@ -1962,7 +1991,11 @@
             { id: 'health', title: 'Infectious Disease Analysis — Nigeria', tag: 'Public Health', img: '', thumb: 'health-thumb', url: '#health', linkLabel: 'Open Analysis', internal: true, stack: ['Chart.js', 'Epidemiology', 'Scenario modelling', 'JavaScript'],
               problem: 'Poverty and gaps in prevention services shape who gets infected and who gets treated, but the evidence is scattered across surveys. Decision makers need one clear picture, and a way to ask what would change it.',
               solution: 'I pulled published figures from UNAIDS, the national HIV surveillance survey and the National Bureau of Statistics into linked charts, then built a transparent cohort model where condom use, testing and treatment, PrEP and livelihood support can be adjusted to see the effect on new infections.',
-              features: ['Sourced HIV prevalence comparison across adults and key populations', 'Multidimensional poverty by area type and state extremes', 'Interactive 5-year scenario model with four prevention levers', 'Auto-written insight that reports infections averted', 'Plain-language limits: associations, not causation'] }
+              features: ['Sourced HIV prevalence comparison across adults and key populations', 'Multidimensional poverty by area type and state extremes', 'Interactive 5-year scenario model with four prevention levers', 'Auto-written insight that reports infections averted', 'Plain-language limits: associations, not causation'] },
+            { id: 'lagoshustle', title: 'Lagos Hustle — 3D Browser Game', tag: '3D Web Game', img: 'image_112.png', url: 'https://lagoshust.netlify.app/', linkLabel: 'Play Game', stack: ['Three.js', 'JavaScript', 'HTML5', 'Game Physics'],
+              problem: 'Open-world action games usually require heavy downloads or desktop hardware, making them inaccessible directly in a mobile or desktop web browser.',
+              solution: 'I engineered a lightweight, low-poly 3D open-world game set in Lagos that runs directly in the browser, complete with vehicle driving, combat, side jobs, enterable shops/buildings, in-game radio, and adaptive touch controls for mobile.',
+              features: ['Open-world city exploration on foot and in vehicles with nitro', 'Interactive shops (clinic, market, garage) and enterable interiors', 'Rival gang combat, side jobs, and dynamic police heat system', 'Full desktop keyboard/mouse support plus responsive mobile touch controls'] }
         ];
 
         const TIMELINE = [
@@ -2361,150 +2394,144 @@
             PROJECTS.map(p => ({ label: p.title, group: 'Case study', icon: 'book-open', run: () => openProject(p.id) })),
             POSTS.map(p => ({ label: p.title, group: 'Note', icon: 'file-text', run: () => openPost(p.id) })),
             [
-                { label: 'Toggle dark / light theme', group: 'Action', icon: 'sun-moon', run: () => $('#theme-toggle').click() },
-                { label: 'Download CV (PDF)', group: 'Action', icon: 'download', run: () => window.open('Bright%20eirc%20GitHub%202.pdf', '_blank') },
-                { label: 'Ask Bright (chat)', group: 'Action', icon: 'message-circle', run: () => openDock('ask') },
-                { label: 'Open terminal', group: 'Action', icon: 'terminal', run: () => openDock('term') },
-                { label: 'Email me', group: 'Action', icon: 'mail', run: () => { location.href = 'mailto:' + ME.email; } },
-                { label: 'Chat on WhatsApp', group: 'Action', icon: 'phone', run: () => window.open(ME.wa, '_blank', 'noopener') },
-                { label: 'Open GitHub profile', group: 'Action', icon: 'github', run: () => window.open(ME.gh, '_blank', 'noopener') }
-            ]);
-        let pSel = 0, pShown = [];
-        function pRender() {
-            const q = pIn.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-            pShown = ITEMS.filter(i => q.every(w => (i.label + ' ' + i.group).toLowerCase().includes(w)));
-            pSel = Math.min(pSel, Math.max(0, pShown.length - 1));
-            pList.innerHTML = pShown.length ? pShown.map((i, n) => '<li role="option" data-n="' + n + '" class="' + (n === pSel ? 'sel' : '') + '" aria-selected="' + (n === pSel) + '"><i data-lucide="' + i.icon + '"></i><span>' + esc(i.label) + '</span><span class="grp">' + i.group + '</span></li>').join('') : '<li style="cursor:default">No results. Try a project name or "contact".</li>';
+                { label: 'Switch light / dark theme', group: 'Action', icon: 'sun', run: () => { const b = $('#theme-toggle'); if (b) b.click(); } },
+                { label: 'Open Ask Bright', group: 'Action', icon: 'message-circle', run: () => openDock('ask') },
+                { label: 'Open Terminal', group: 'Action', icon: 'terminal', run: () => openDock('term') },
+                { label: 'Download CV', group: 'Action', icon: 'download', run: () => { const a = document.createElement('a'); a.href = 'Bright%20eirc%20GitHub%202.pdf'; a.download = 'Bright_eirc_GitHub_2.pdf'; a.click(); } },
+                { label: 'Copy email address', group: 'Action', icon: 'copy', run: () => navigator.clipboard && navigator.clipboard.writeText(ME.email) }
+            ]
+        );
+        let pIdx = 0, pMatches = ITEMS;
+        function openPalette() {
+            lastFocus = document.activeElement;
+            palette.classList.add('is-open'); palette.setAttribute('aria-hidden', 'false'); lock(true);
+            pIn.value = ''; pIdx = 0; renderPalette(); pIn.focus();
+        }
+        function closePalette() {
+            if (!palette.classList.contains('is-open')) return;
+            palette.classList.remove('is-open'); palette.setAttribute('aria-hidden', 'true'); lock(false);
+            if (lastFocus && lastFocus.focus) lastFocus.focus();
+        }
+        function renderPalette() {
+            const q = pIn.value.trim().toLowerCase();
+            pMatches = q ? ITEMS.filter(x => (x.label + ' ' + x.group).toLowerCase().includes(q)) : ITEMS;
+            if (pIdx >= pMatches.length) pIdx = 0;
+            pList.innerHTML = pMatches.length ? pMatches.map((m, i) =>
+                '<li role="option" aria-selected="' + (i === pIdx) + '" class="' + (i === pIdx ? 'sel' : '') + '" data-i="' + i + '"><i data-lucide="' + m.icon + '"></i><span>' + esc(m.label) + '</span><span class="grp">' + esc(m.group) + '</span></li>').join('') : '<li class="muted">No match</li>';
             icons();
-            const s = $('.sel', pList); if (s) s.scrollIntoView({ block: 'nearest' });
         }
-        function openPalette() { lastFocus = document.activeElement; palette.classList.add('is-open'); palette.setAttribute('aria-hidden', 'false'); lock(true); pIn.value = ''; pSel = 0; pRender(); pIn.focus(); }
-        function closePalette() { if (!palette.classList.contains('is-open')) return; palette.classList.remove('is-open'); palette.setAttribute('aria-hidden', 'true'); lock(false); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
-        function pRun(n) { const it = pShown[n]; if (!it) return; closePalette(); setTimeout(it.run, 30); }
-        pIn.addEventListener('input', () => { pSel = 0; pRender(); });
+        pIn.addEventListener('input', () => { pIdx = 0; renderPalette(); });
         pIn.addEventListener('keydown', e => {
-            if (e.key === 'ArrowDown') { e.preventDefault(); pSel = (pSel + 1) % Math.max(1, pShown.length); pRender(); }
-            else if (e.key === 'ArrowUp') { e.preventDefault(); pSel = (pSel - 1 + pShown.length) % Math.max(1, pShown.length); pRender(); }
-            else if (e.key === 'Enter') { e.preventDefault(); pRun(pSel); }
+            if (e.key === 'ArrowDown') { e.preventDefault(); pIdx = (pIdx + 1) % Math.max(1, pMatches.length); renderPalette(); }
+            else if (e.key === 'ArrowUp') { e.preventDefault(); pIdx = (pIdx - 1 + Math.max(1, pMatches.length)) % Math.max(1, pMatches.length); renderPalette(); }
+            else if (e.key === 'Enter' && pMatches[pIdx]) { e.preventDefault(); const fn = pMatches[pIdx].run; closePalette(); fn(); }
         });
-        pList.addEventListener('click', e => { const li = e.target.closest('li[data-n]'); if (li) pRun(+li.dataset.n); });
+        pList.addEventListener('click', e => { const li = e.target.closest('li[data-i]'); if (!li) return; const fn = pMatches[+li.dataset.i].run; closePalette(); fn(); });
         palette.addEventListener('click', e => { if (e.target === palette) closePalette(); });
-        $('#palette-btn').addEventListener('click', openPalette);
-
-        const dock = $('#dock'), fab = $('#dock-fab');
-        function setPane(p) {
-            $$('#dock .tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.pane === p)));
-            $('#pane-ask').classList.toggle('is-on', p === 'ask'); $('#pane-term').classList.toggle('is-on', p === 'term');
-            setTimeout(() => (p === 'ask' ? $('#ask-input') : $('#term-input')).focus(), 30);
-        }
-        function openDock(p) { dock.classList.add('is-open'); fab.setAttribute('aria-expanded', 'true'); setPane(p || 'ask'); if (p === 'term' && !$('#term-out').children.length) termBoot(); if (p !== 'term' && !$('#ask-msgs').children.length) askBoot(); }
-        function closeDock() { dock.classList.remove('is-open'); fab.setAttribute('aria-expanded', 'false'); }
-        fab.addEventListener('click', () => dock.classList.contains('is-open') ? closeDock() : openDock('ask'));
-        $$('#dock .tabs button').forEach(b => b.addEventListener('click', () => { setPane(b.dataset.pane); if (b.dataset.pane === 'term' && !$('#term-out').children.length) termBoot(); if (b.dataset.pane === 'ask' && !$('#ask-msgs').children.length) askBoot(); }));
-
-        const KB = [
-            { k: ['who', 'about', 'yourself', 'introduce', 'hello', 'hi', 'hey'], a: 'I am Orobosa Bright Eric (Bright DeV), a full-stack web developer and data analyst. I build responsive websites, web apps and dashboards.' },
-            { k: ['skill', 'stack', 'tech', 'language', 'tools', 'know'], a: SKILLS_TXT },
-            { k: ['hiv', 'disease', 'infectious', 'sti', 'poverty', 'prostitution', 'sex', 'epidemiology', 'health', 'nigeria'], a: 'I built a public health analysis of poverty, sex work and infectious disease in Nigeria, with sourced figures and an interactive scenario model. <a href="#health" data-goto="health">Open it</a>.' },
-            { k: ['project', 'portfolio', 'built', 'work', 'examples', 'clients'], a: 'I have shipped 10 projects: a restaurant app, two e-commerce storefronts, a real estate platform, a church network site, an AI chatbot, an automobile workshop site, an analytics dashboard and a public health data analysis. <a href="#projects" data-goto="projects">See them</a>.' },
-            { k: ['price', 'cost', 'charge', 'budget', 'rate', 'quote', 'pay', 'much'], a: 'Pricing depends on scope. Choose a budget range in <a href="#contact" data-goto="contact">the project form</a> and I will reply with a clear quote.' },
-            { k: ['long', 'time', 'deadline', 'fast', 'turnaround', 'when', 'weeks'], a: 'A focused business site usually takes one to two weeks once I have your content. Apps with accounts take longer.' },
-            { k: ['hire', 'available', 'freelance', 'job', 'full-time', 'employ', 'open'], a: 'Yes, I am available for freelance and full-time roles. <a href="#contact" data-goto="contact">Send me a message</a>.' },
-            { k: ['contact', 'email', 'whatsapp', 'phone', 'reach', 'call', 'message'], a: 'Email: ' + ME.email + '. WhatsApp: <a href="' + ME.wa + '" target="_blank" rel="noopener">chat here</a>. Or use the <a href="#contact" data-goto="contact">project form</a>.' },
-            { k: ['data', 'dashboard', 'analytics', 'analysis', 'excel', 'chart', 'report'], a: 'I turn spreadsheets into interactive dashboards. Try the <a href="#dashboard" data-goto="dashboard">live example</a>: it recalculates as you change filters.' },
-            { k: ['github', 'repo', 'code', 'source'], a: 'My latest repositories are <a href="#github" data-goto="github">on this page</a>, pulled live from <a href="' + ME.gh + '" target="_blank" rel="noopener">GitHub</a>.' },
-            { k: ['cv', 'resume', 'experience', 'education'], a: 'You can <a href="Bright%20eirc%20GitHub%202.pdf" download="Bright_eirc_GitHub_2.pdf">download my CV as a PDF</a> or see the <a href="#journey" data-goto="journey">timeline</a>.' },
-            { k: ['service', 'offer', 'do', 'build', 'make'], a: 'Business websites, web apps, e-commerce, dashboards and redesigns. <a href="#services" data-goto="services">Details here</a>.' },
-            { k: ['host', 'domain', 'deploy', 'maintenance', 'support'], a: 'Yes. I deploy to hosts like Netlify or GitHub Pages, connect your domain and show you how to update the site.' },
-            { k: ['3d', 'three', 'animation', 'theme', 'dark', 'light'], a: 'The 3D hero uses Three.js and the theme switch uses CSS variables. I wrote about both in the <a href="#blog" data-goto="blog">build notes</a>.' }
-        ];
-        const SUGG = ['What do you build?', 'What is your stack?', 'How much does it cost?', 'Are you available?'];
-        function bubble(cls, html, asText) { const m = $('#ask-msgs'), b = document.createElement('div'); b.className = 'bubble ' + cls; if (asText) b.textContent = html; else b.innerHTML = html; m.appendChild(b); m.scrollTop = m.scrollHeight; }
-        function answer(q) {
-            const w = q.toLowerCase().replace(/[^a-z0-9\s+#.-]/g, ' ').split(/\s+/).filter(Boolean);
-            let best = null, score = 0;
-            KB.forEach(e => { const s = e.k.reduce((n, k) => n + (w.some(x => x === k || (k.length > 3 && x.startsWith(k))) ? 1 : 0), 0); if (s > score) { score = s; best = e; } });
-            return best ? best.a : 'I am not sure about that one. I can tell you about my skills, projects, pricing, availability or how to get in touch, or you can <a href="#contact" data-goto="contact">message Bright directly</a>.';
-        }
-        function askBoot() { bubble('bot', 'Hi, I am a quick guide to Bright\'s work. Ask me anything about skills, projects, pricing or availability.'); $('#ask-sugg').innerHTML = SUGG.map(s => '<button type="button">' + esc(s) + '</button>').join(''); }
-        function askSend(q) { if (!q.trim()) return; bubble('me', q, true); setTimeout(() => bubble('bot', answer(q)), 350); }
-        $('#ask-form').addEventListener('submit', e => { e.preventDefault(); const i = $('#ask-input'); askSend(i.value); i.value = ''; });
-        $('#ask-sugg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) askSend(b.textContent); });
-        $('#ask-msgs').addEventListener('click', e => {
-            const g = e.target.closest('[data-goto]'); if (g) { e.preventDefault(); closeDock(); goto(g.dataset.goto); }
-        });
-
-        const tOut = $('#term-out'), tIn = $('#term-input'), hist = []; let hi = 0;
-        function tp(html) { const d = document.createElement('div'); d.innerHTML = html; tOut.appendChild(d); tOut.scrollTop = tOut.scrollHeight; }
-        function termBoot() { tp('<span class="h">Bright DeV terminal</span>\nType <span class="p">help</span> to see commands.\n'); }
-        const COMMANDS = {
-            help: () => 'Commands:\n  about        who I am\n  skills       what I work with\n  projects     list projects\n  open &lt;n&gt;     open a case study (number or name)\n  goto &lt;id&gt;    jump to a section (e.g. goto health)\n  github       open my GitHub\n  contact      how to reach me\n  cv           download my CV\n  theme        toggle dark / light\n  hire         start a project\n  clear        clear the screen\n  ask ...      ask a question in plain English',
-            about: () => 'Orobosa Bright Eric (Bright DeV). Full-stack web developer and data analyst.',
-            whoami: () => 'visitor (welcome)',
-            skills: () => esc(SKILLS_TXT).replace(/\. /g, '.\n'),
-            projects: () => PROJECTS.map((p, i) => (i + 1) + '. ' + esc(p.title)).join('\n') + '\n\nUse "open &lt;n&gt;" to read a case study.',
-            contact: () => 'Email: ' + ME.email + '\nGitHub: github.com/' + ME.user + '\nOr type "hire".',
-            github: () => { window.open(ME.gh, '_blank', 'noopener'); return 'Opening GitHub...'; },
-            cv: () => { window.open('Bright%20eirc%20GitHub%202.pdf', '_blank'); return 'Opening CV PDF...'; },
-            hire: () => { closeDock(); goto('contact'); return 'Taking you to the project form...'; },
-            theme: () => { $('#theme-toggle').click(); return 'Theme switched.'; },
-            clear: () => { tOut.innerHTML = ''; return null; },
-            date: () => new Date().toString(),
-            ls: () => SECTIONS.map(s => s[0]).join('  '),
-            sudo: () => '<span class="e">Nice try. Permission denied.</span>'
-        };
-        function termRun(line) {
-            tp('<span class="p">$</span> ' + esc(line));
-            const parts = line.trim().split(/\s+/), cmd = (parts[0] || '').toLowerCase(), arg = parts.slice(1).join(' ');
-            if (!cmd) return;
-            let out;
-            if (cmd === 'open') {
-                const p = PROJECTS[+arg - 1] || PROJECTS.find(x => x.id === arg.toLowerCase() || x.title.toLowerCase().includes(arg.toLowerCase()));
-                out = p && arg ? (openProject(p.id), 'Opening ' + esc(p.title) + '...') : '<span class="e">No project matches "' + esc(arg) + '". Try "projects".</span>';
-            } else if (cmd === 'goto') {
-                out = SECTIONS.some(s => s[0] === arg.toLowerCase()) ? (closeDock(), goto(arg.toLowerCase()), 'Jumping to ' + esc(arg) + '...') : '<span class="e">Unknown section. Try: ' + SECTIONS.map(s => s[0]).join(', ') + '</span>';
-            } else if (cmd === 'ask') {
-                out = arg ? answer(arg).replace(/<a [^>]*>([^<]*)<\/a>/g, '$1') : 'Usage: ask &lt;your question&gt;';
-            } else if (cmd === 'echo') { out = esc(arg); }
-            else if (COMMANDS[cmd]) { out = COMMANDS[cmd](); }
-            else { out = '<span class="e">Command not found: ' + esc(cmd) + '.</span> Type help.'; }
-            if (out) tp(out);
-        }
-        $('#term-form').addEventListener('submit', e => { e.preventDefault(); const v = tIn.value; if (v.trim()) { hist.push(v); hi = hist.length; } tIn.value = ''; termRun(v); });
-        tIn.addEventListener('keydown', e => {
-            if (e.key === 'ArrowUp' && hist.length) { e.preventDefault(); hi = Math.max(0, hi - 1); tIn.value = hist[hi]; }
-            else if (e.key === 'ArrowDown' && hist.length) { e.preventDefault(); hi = Math.min(hist.length, hi + 1); tIn.value = hist[hi] || ''; }
-        });
+        const pBtn = $('#palette-btn'); if (pBtn) pBtn.addEventListener('click', openPalette);
 
         document.addEventListener('keydown', e => {
-            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palette.classList.contains('is-open') ? closePalette() : openPalette(); return; }
-            if (e.key === 'Escape') { closePalette(); closeModal(); closeDock(); return; }
-            if (e.key === 'Tab' && modal.classList.contains('is-open')) {
-                const f = $$('a[href],button:not([disabled])', sheet).filter(x => x.offsetParent !== null);
-                if (!f.length) return;
-                const first = f[0], last = f[f.length - 1];
-                if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-                else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-            }
+            if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palette.classList.contains('is-open') ? closePalette() : openPalette(); return; }
+            if (e.key === 'Escape') { closeModal(); closePalette(); closeDock(); }
         });
 
+        const dock = $('#dock'), fab = $('#dock-fab'), termIn = $('#term-input'), termOut = $('#term-out'), askMsgs = $('#ask-msgs');
+        let dockFocus = null;
+        function setTab(name) {
+            $$('#dock .tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.pane === name)));
+            $$('#dock .pane').forEach(p => p.classList.toggle('is-on', p.id === 'pane-' + name));
+            if (name === 'term') termIn.focus(); else $('#ask-input').focus();
+        }
+        function openDock(tab) {
+            if (!dock.classList.contains('is-open')) dockFocus = document.activeElement;
+            dock.classList.add('is-open'); fab.setAttribute('aria-expanded', 'true');
+            setTab(tab || 'ask');
+            if (tab === 'term' && !termOut.children.length) printTerm('Type help for commands.', 'h');
+            if ((!tab || tab === 'ask') && !askMsgs.children.length) greetAsk();
+        }
+        function closeDock() {
+            if (!dock.classList.contains('is-open')) return;
+            dock.classList.remove('is-open'); fab.setAttribute('aria-expanded', 'false');
+            if (dockFocus && dockFocus.focus) dockFocus.focus();
+            dockFocus = null;
+        }
+        fab.addEventListener('click', () => dock.classList.contains('is-open') ? closeDock() : openDock('ask'));
+        $$('#dock .tabs button').forEach(b => b.addEventListener('click', () => setTab(b.dataset.pane)));
+
+        const KB = [
+            { k: ['price', 'cost', 'rate', 'budget', 'charge', 'how much'], a: 'Pricing depends on scope. Pick a budget range in the <a href="#contact" data-close-goto="contact">project form</a> and I will send a clear quote.' },
+            { k: ['time', 'long', 'fast', 'timeline', 'turnaround', 'weeks'], a: 'A focused business site usually takes one to two weeks once content is ready; web apps take longer. Check <a href="#services" data-close-goto="services">Services</a>.' },
+            { k: ['skill', 'stack', 'tech', 'language', 'know', 'do you use'], a: esc(SKILLS_TXT) },
+            { k: ['project', 'work', 'build', 'built', 'portfolio', 'live'], a: 'I have shipped 11+ projects, including Feane, Volthaus, Baithak, Lekki Haven, KMN, Orobosa Auto, Lagos Hustle, and interactive analytics/public health tools. See <a href="#projects" data-close-goto="projects">Projects</a>.' },
+            { k: ['health', 'hiv', 'poverty', 'disease', 'nigeria', 'epidemiology'], a: 'The <a href="#health" data-close-goto="health">health analysis</a> section looks at HIV prevalence and multidimensional poverty in Nigeria and lets you test prevention scenarios.' },
+            { k: ['hire', 'available', 'job', 'freelance', 'role'], a: 'Yes, I am open to freelance projects and full-time roles. Jump to <a href="#contact" data-close-goto="contact">Contact</a> or email <a href="mailto:' + ME.email + '">' + ME.email + '</a>.' },
+            { k: ['contact', 'email', 'whatsapp', 'phone', 'reach'], a: 'Email <a href="mailto:' + ME.email + '">' + ME.email + '</a>, message on <a href="' + ME.wa + '" target="_blank" rel="noopener noreferrer">WhatsApp</a>, or use the <a href="#contact" data-close-goto="contact">form</a>.' }
+        ];
+        function addBubble(who, html) {
+            const d = document.createElement('div'); d.className = 'bubble ' + who; d.innerHTML = html; askMsgs.appendChild(d); askMsgs.scrollTop = askMsgs.scrollHeight;
+        }
+        function greetAsk() {
+            addBubble('bot', 'Hi. Ask me about my skills, projects, timelines or how we can work together.');
+            const sug = ['What do you build?', 'How long does it take?', 'How can I contact you?'];
+            $('#ask-sugg').innerHTML = sug.map(s => '<button type="button">' + esc(s) + '</button>').join('');
+        }
+        $('#ask-sugg').addEventListener('click', e => { if (e.target.tagName === 'BUTTON') runAsk(e.target.textContent); });
+        function runAsk(q) {
+            addBubble('me', esc(q));
+            const low = q.toLowerCase();
+            const hit = KB.find(x => x.k.some(w => low.includes(w)));
+            addBubble('bot', hit ? hit.a : 'I can tell you about my skills, projects or availability, or you can <a href="#contact" data-close-goto="contact">send a message</a> directly.');
+        }
+        $('#ask-form').addEventListener('submit', e => { e.preventDefault(); const v = $('#ask-input').value.trim(); if (!v) return; $('#ask-input').value = ''; runAsk(v); });
+
+        function printTerm(txt, cls) {
+            const d = document.createElement('div'); if (cls) d.className = cls; d.textContent = txt;
+            termOut.appendChild(d); termOut.scrollTop = termOut.scrollHeight;
+        }
+        const CMDS = {
+            help: () => 'Commands: help, about, skills, projects, open <n>, contact, theme, clear',
+            about: () => 'Orobosa Bright Eric (Bright DeV) — Full-stack web developer & data analyst.',
+            skills: () => SKILLS_TXT,
+            projects: () => PROJECTS.map((p, i) => (i + 1) + '. ' + p.title + ' (' + p.id + ')').join('\n'),
+            open: arg => { const i = +arg - 1, p = PROJECTS[i] || PROJECTS.find(x => x.id === arg); if (!p) return 'No such project. Try: projects'; openProject(p.id); return 'Opened ' + p.id; },
+            contact: () => 'Email: ' + ME.email + '\nWhatsApp: ' + ME.wa,
+            theme: () => { const b = $('#theme-toggle'); if (b) b.click(); return 'Toggled theme.'; },
+            clear: () => { termOut.innerHTML = ''; return null; }
+        };
+        $('#term-form').addEventListener('submit', e => {
+            e.preventDefault(); const raw = termIn.value.trim(); termIn.value = ''; if (!raw) return;
+            printTerm('bright@dev:~$ ' + raw, 'p');
+            const parts = raw.split(/\s+/), cmd = parts[0].toLowerCase(), arg = parts.slice(1).join(' ');
+            if (!CMDS[cmd]) { printTerm('Unknown command: ' + cmd + '. Type help.', 'e'); return; }
+            const out = CMDS[cmd](arg); if (out != null) printTerm(out);
+        });
+
+        $$('[data-prefill]').forEach(a => a.addEventListener('click', () => {
+            const sel = $('#f-type'); if (sel && !sel.value) sel.value = 'Business website';
+        }));
+
         const form = $('#project-form'), note = $('#form-note');
+        function showNote(ok, msg) { note.className = 'form-note ' + (ok ? 'ok' : 'err'); note.textContent = msg; }
         if (form) form.addEventListener('submit', async e => {
             e.preventDefault();
-            if (!form.checkValidity()) { form.reportValidity(); return; }
-            if (form.botcheck && form.botcheck.checked) return;
-            const btn = $('button[type="submit"]', form), label = btn.innerHTML;
-            btn.innerHTML = '<span class="btn-spinner"></span>Sending…'; btn.disabled = true; btn.style.opacity = '.85';
-            note.className = 'form-note';
+            const btn = $('button[type="submit"]', form);
+            if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+            btn.disabled = true; btn.innerHTML = '<span class="btn-spinner" aria-hidden="true"></span>Sending...';
+            showNote(true, ''); note.className = 'form-note';
             try {
-                const res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
-                const j = await res.json();
-                if (!res.ok || !j.success) throw new Error(j.message || 'Request failed');
-                form.reset();
-                note.textContent = 'Message sent. I will reply to your email soon.'; note.className = 'form-note ok';
+                const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+                const data = await res.json().catch(() => ({}));
+                if (res.ok && (data.success === undefined || data.success)) {
+                    showNote(true, 'Sent. Thank you for reaching out — I will reply soon.');
+                    form.reset();
+                } else {
+                    showNote(false, data.message || 'Could not send right now. Please email ' + ME.email + ' or try again.');
+                }
             } catch (err) {
-                note.innerHTML = 'The message could not be sent. Please try again, or email <a href="mailto:' + ME.email + '" style="text-decoration:underline">' + ME.email + '</a> directly.'; note.className = 'form-note err';
-            } finally { btn.innerHTML = label; btn.disabled = false; btn.style.opacity = ''; icons(); }
+                showNote(false, 'Network error. Please check your connection or email ' + ME.email + '.');
+            } finally {
+                btn.disabled = false; btn.innerHTML = btn.dataset.html; icons();
+            }
         });
 
         icons();
